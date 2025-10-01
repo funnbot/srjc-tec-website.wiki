@@ -1,7 +1,3 @@
-## Visual Studio Code
-Visual Studio Code (a.k.a. `VS Code`, `vscode`, or sometimes just  `code`).
-Is a completely separate product from `Visual Studio`
-
 ## git and GitHub
 [GitHub](https://github.com) is basically a server that is running the same `git` software and storing a copy of the same git repository (repo) that is on your local machine. The version on GitHub is called a `remote` by default, named, `origin`. When working on a fork (copy), the original `remote` repository ([funnbot/srjc-tec-website](https://github.com/funnbot/srjc-tec-website)) is known as `upstream`. Therefore, a `pull request` is you requesting that `upstream` pull the changes from your `origin` into itself.
 
