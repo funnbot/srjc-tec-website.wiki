@@ -1,0 +1,4 @@
+Welcome to the srjc-tec-website wiki!
+
+* [[Development Setup]]
+* [[General Information]]
